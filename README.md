@@ -127,7 +127,7 @@
 ## Kotlin 
 
 - [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) - Open source alternative to Nova launcher.
-- [mohammadmrh12/glassio](https://github.com/mohammadmrh12/glassio) - Glassio — home screen for Google TV / Android TV: liquid glass, widgets, floating icons, Nuvio, Stremio & Jellyfin catalogs with trailers, search, music, Continue Watching, 4K/HDR screensaver, Hue Syn
+- [mohammadmrh12/glassio](https://github.com/mohammadmrh12/glassio) - Glassio — home screen for Google TV / Android TV: liquid glass, widgets, Ask Glassio (AI with your own Gemini key), floating icons, Nuvio, Stremio & Jellyfin catalogs with trailers, search, music with
 - [owen282000/life-dashboard-companion-app](https://github.com/owen282000/life-dashboard-companion-app) - Send Health Connect and screen time per app from your Android phone to Home Assistant, MQTT or your own webhook. 41 data types, a backfill of all your history, HMAC-signed, no cloud and no trackers. €
 - [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck) - DroidDeck brings the SteamOS experience to Android
 - [anasmadrhar/hass-android](https://github.com/anasmadrhar/hass-android) - Home Assistant Companion for Android
