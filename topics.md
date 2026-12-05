@@ -299,7 +299,7 @@
 ## home-assistant 
 
 - [alexsto1an/ha-ani-weather-card](https://github.com/alexsto1an/ha-ani-weather-card) - Live weather, on your dashboard: a Home Assistant card that turns your forecast into a living sky, with a sun tracker to match.
-- [mohammadmrh12/glassio](https://github.com/mohammadmrh12/glassio) - Glassio — home screen for Google TV / Android TV: liquid glass, widgets, floating icons, Nuvio, Stremio & Jellyfin catalogs with trailers, search, music, Continue Watching, 4K/HDR screensaver, Hue Syn
+- [mohammadmrh12/glassio](https://github.com/mohammadmrh12/glassio) - Glassio — home screen for Google TV / Android TV: liquid glass, widgets, Ask Glassio (AI with your own Gemini key), floating icons, Nuvio, Stremio & Jellyfin catalogs with trailers, search, music with
 - [sebastianwilczek/ha-ps5](https://github.com/sebastianwilczek/ha-ps5) - Unofficial Home Assistant integration for the PS5: installed titles, purchased library, remote download queue and progress, and starting or cancelling remote downloads.
 - [owen282000/life-dashboard-companion-app](https://github.com/owen282000/life-dashboard-companion-app) - Send Health Connect and screen time per app from your Android phone to Home Assistant, MQTT or your own webhook. 41 data types, a backfill of all your history, HMAC-signed, no cloud and no trackers. €
 - [jorgediez/ha-youtube-on-tv](https://github.com/jorgediez/ha-youtube-on-tv) - See and control the YouTube app on your TV from Home Assistant: what's playing, mute ads, auto-skip them, manage the queue.
@@ -363,11 +363,11 @@
 
 ## jetpack-compose 
 
-- [mohammadmrh12/glassio](https://github.com/mohammadmrh12/glassio) - Glassio — home screen for Google TV / Android TV: liquid glass, widgets, floating icons, Nuvio, Stremio & Jellyfin catalogs with trailers, search, music, Continue Watching, 4K/HDR screensaver, Hue Syn
+- [mohammadmrh12/glassio](https://github.com/mohammadmrh12/glassio) - Glassio — home screen for Google TV / Android TV: liquid glass, widgets, Ask Glassio (AI with your own Gemini key), floating icons, Nuvio, Stremio & Jellyfin catalogs with trailers, search, music with
 
 ## kotlin 
 
-- [mohammadmrh12/glassio](https://github.com/mohammadmrh12/glassio) - Glassio — home screen for Google TV / Android TV: liquid glass, widgets, floating icons, Nuvio, Stremio & Jellyfin catalogs with trailers, search, music, Continue Watching, 4K/HDR screensaver, Hue Syn
+- [mohammadmrh12/glassio](https://github.com/mohammadmrh12/glassio) - Glassio — home screen for Google TV / Android TV: liquid glass, widgets, Ask Glassio (AI with your own Gemini key), floating icons, Nuvio, Stremio & Jellyfin catalogs with trailers, search, music with
 - [owen282000/life-dashboard-companion-app](https://github.com/owen282000/life-dashboard-companion-app) - Send Health Connect and screen time per app from your Android phone to Home Assistant, MQTT or your own webhook. 41 data types, a backfill of all your history, HMAC-signed, no cloud and no trackers. €
 
 ## kubernetes 
