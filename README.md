@@ -99,7 +99,7 @@
 - [GreenNovaEmma/migraine-risk-card](https://github.com/GreenNovaEmma/migraine-risk-card) - A science-backed environmental migraine risk monitoring card for Home Assistant. Tracks 9 weather and air quality factors known to trigger migraines and displays a composite risk score with a visual g
 - [TheIcelandicguy/entity-manager](https://github.com/TheIcelandicguy/entity-manager) - Home Assistant integration for managing disabled and enabled entities
 - [MickyGX/launcharr](https://github.com/MickyGX/launcharr) - 
-- [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) - Home Assistant custom component for real-time viewing of almost any camera stream using WebRTC and other technologies.
+- [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) - Home Assistant integration and dashboard card for low-latency camera streaming, powered by go2rtc
 - [Pratilectron/footballia-auto-video-downloader](https://github.com/Pratilectron/footballia-auto-video-downloader) - This Chrome Extension automatically detects and downloads video files from websites as soon as they are played, supporting formats such as `.mp4`, `.webm`, `.m3u8`, and `.ts`.
 - [Robertg761/HA-Desktop-Widget](https://github.com/Robertg761/HA-Desktop-Widget) - Free, open-source Home Assistant desktop app and widget for Windows, macOS, and Linux. Control devices, view sensors, and pin entities to your desktop.
 - [adm1nsys/Ledvance-A60-Plugin](https://github.com/adm1nsys/Ledvance-A60-Plugin) - Homebridge plugin: the LEDVANCE Smart+ WiFi E27 A60 RGBW bulb in Apple HomeKit, controlled locally without the cloud.
@@ -302,7 +302,7 @@
 - [alexsto1an/ha-ani-weather-card](https://github.com/alexsto1an/ha-ani-weather-card) - Live weather, on your dashboard: a Home Assistant card that turns your forecast into a living sky, with a sun tracker to match.
 - [actualbudget/actual](https://github.com/actualbudget/actual) - A local-first personal finance app
 - [konewka17/timeline_card](https://github.com/konewka17/timeline_card) - 
-- [germondai/trawl](https://github.com/germondai/trawl) - Self-hosted scraping engine — bypasses any JS challenge & captcha: Cloudflare, Turnstile, reCAPTCHA, hCaptcha, GeeTest. FlareSolverr & Byparr alternative and drop-in replacement for your *arr stack.
+- [germondai/trawl](https://github.com/germondai/trawl) - Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
 - [apocaliss92/scrypted-wyze-native](https://github.com/apocaliss92/scrypted-wyze-native) - 
 - [TheScubaDiver/camera-gallery-card](https://github.com/TheScubaDiver/camera-gallery-card) - Camera Gallery Card is a fast and interactive media gallery card for Home Assistant. Browse doorbell snapshots and recordings in a clean timeline view, filter by day, scrub through events, preview med
 - [cer0Labs/PlixMetrics](https://github.com/cer0Labs/PlixMetrics) - A self-hosted, real-time Plex network monitoring dashboard. Track multiple Tautulli instances, visualize streaming activity on a world map, and analyze viewing statistics.
