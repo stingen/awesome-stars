@@ -165,6 +165,7 @@
 
 ## Python 
 
+- [bskrobek/spoofoogle](https://github.com/bskrobek/spoofoogle) - Local voice assistant for Google Home Mini Gen1 and Nest Mini Gen2. Native Hey Google, follow-up conversations and timers, local Whisper/Piper, Home Assistant, and Codex CLI, OpenAI or DeepSeek. PL/EN
 - [ethanlee1276/App](https://github.com/ethanlee1276/App) - My sports app
 - [sebastianwilczek/ha-ps5](https://github.com/sebastianwilczek/ha-ps5) - Unofficial Home Assistant integration for the PS5: installed titles, purchased library, remote download queue and progress, and starting or cancelling remote downloads.
 - [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) - Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
