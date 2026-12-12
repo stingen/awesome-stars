@@ -302,6 +302,7 @@
 
 ## home-assistant 
 
+- [bskrobek/spoofoogle](https://github.com/bskrobek/spoofoogle) - Local voice assistant for Google Home Mini Gen1 and Nest Mini Gen2. Native Hey Google, follow-up conversations and timers, local Whisper/Piper, Home Assistant, and Codex CLI, OpenAI or DeepSeek. PL/EN
 - [alexsto1an/ha-ani-weather-card](https://github.com/alexsto1an/ha-ani-weather-card) - Live weather, on your dashboard: a Home Assistant card that turns your forecast into a living sky, with a sun tracker to match.
 - [mohammadmrh12/glassio](https://github.com/mohammadmrh12/glassio) - Glassio — home screen for Google TV / Android TV: liquid glass, widgets, Ask Glassio (AI with your own Gemini key), floating icons, Nuvio, Stremio & Jellyfin catalogs with trailers, search, music with
 - [sebastianwilczek/ha-ps5](https://github.com/sebastianwilczek/ha-ps5) - Unofficial Home Assistant integration for the PS5: installed titles, purchased library, remote download queue and progress, and starting or cancelling remote downloads.
