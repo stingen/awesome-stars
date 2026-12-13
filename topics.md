@@ -544,7 +544,7 @@
 - [AcidAlchamy/Acids-SportTorrent-Renamer](https://github.com/AcidAlchamy/Acids-SportTorrent-Renamer) - Python script to rename SportTorrents files to TSDB naming convention to appease SportScanner Plex agent for proper metadata parsing
 - [erickok/transdroid](https://github.com/erickok/transdroid) - Manage your torrents from your Android device
 - [iptv-org/iptv](https://github.com/iptv-org/iptv) - Collection of publicly available IPTV channels from all over the world
-- [SuRGeoNix/Flyleaf](https://github.com/SuRGeoNix/Flyleaf) - Windows Media Player & .NET Media Engine powered by FFmpeg & DirectX
+- [SuRGeoNix/Flyleaf](https://github.com/SuRGeoNix/Flyleaf) - Windows media player & .NET media engine powered by FFmpeg and DirectX
 - [Leinad4Mind/1fichier-dl](https://github.com/Leinad4Mind/1fichier-dl) - 1Fichier Download Manager.
 - [Veritas1000/pdst](https://github.com/Veritas1000/pdst) - DVR & sports tools that work with Plex
 - [robbydyer/sports](https://github.com/robbydyer/sports) - Raspberry Pi RGB Matrix controller for Sports Scoreboards (and others), written in Go
