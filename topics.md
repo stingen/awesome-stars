@@ -505,7 +505,7 @@
 - [ZappBrannigannnn/theSportsDB_PLEX](https://github.com/ZappBrannigannnn/theSportsDB_PLEX) - Plex Scanner and Agent for theSportsDB
 - [ArtyomMinsk/udisc](https://github.com/ArtyomMinsk/udisc) - 
 - [KieronQuinn/uTag](https://github.com/KieronQuinn/uTag) - Use Samsung Galaxy SmartTags on any Android device
-- [foxuio/ha-wyzesense_v2](https://github.com/foxuio/ha-wyzesense_v2) - Custom WyzeSense integration for Home Assistant compatible with latest updates 2025
+- [foxuio/ha-wyzesense_v2](https://github.com/foxuio/ha-wyzesense_v2) - Custom WyzeSense integration for Home Assistant compatible with latest updates
 - [23Phantom08/fussball-tabellen](https://github.com/23Phantom08/fussball-tabellen) - Fussball Tabellen
 - [austin-stuff/udisc_stats](https://github.com/austin-stuff/udisc_stats) - 
 - [dansnexusone/plex_cleaner_3k](https://github.com/dansnexusone/plex_cleaner_3k) - Kill all the rotting content on Plex that no one can be bothered to watch.
