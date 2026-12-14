@@ -121,7 +121,6 @@
 
 - [eddwebster/football_analytics](https://github.com/eddwebster/football_analytics) - 📊⚽  A collection of football analytics projects, data, and analysis by Edd Webster (@eddwebster), including a curated list of publicly available resources published by the football analytics community
 - [ArtyomMinsk/udisc](https://github.com/ArtyomMinsk/udisc) - 
-- [criess374/discgolf](https://github.com/criess374/discgolf) - Data analysis of disc golf etc
 
 ## Kotlin 
 
@@ -225,7 +224,7 @@
 - [JackJPowell/hass-psn](https://github.com/JackJPowell/hass-psn) - Home Assistant integration for the Playstation Network
 - [nichtlegacy/MediaWatch](https://github.com/nichtlegacy/MediaWatch) - Self-hosted Discord bot with one live dashboard for Plex or Jellyfin: active streams, library totals, server state, SABnzbd downloads and Uptime Kuma history.
 - [ZappBrannigannnn/theSportsDB_PLEX](https://github.com/ZappBrannigannnn/theSportsDB_PLEX) - Plex Scanner and Agent for theSportsDB
-- [foxuio/ha-wyzesense_v2](https://github.com/foxuio/ha-wyzesense_v2) - Custom WyzeSense integration for Home Assistant compatible with latest updates 2025
+- [foxuio/ha-wyzesense_v2](https://github.com/foxuio/ha-wyzesense_v2) - Custom WyzeSense integration for Home Assistant compatible with latest updates
 - [austin-stuff/udisc_stats](https://github.com/austin-stuff/udisc_stats) - 
 - [dansnexusone/plex_cleaner_3k](https://github.com/dansnexusone/plex_cleaner_3k) - Kill all the rotting content on Plex that no one can be bothered to watch.
 - [vinefeeder/VineFeeder](https://github.com/vinefeeder/VineFeeder) - A hybrid GUI/Terminal  front-end for Devine, Envied or Unshackle
@@ -261,6 +260,7 @@
 - [Veritas1000/pdst](https://github.com/Veritas1000/pdst) - DVR & sports tools that work with Plex
 - [vinta/awesome-python](https://github.com/vinta/awesome-python) - The definitive list that answers "I want to do X in Python, which tool should I use?"
 - [jfarmer08/ha-wyzeapi](https://github.com/jfarmer08/ha-wyzeapi) - Home Assistant Integration for Wyze Bulbs and Switches
+- [criess374/discgolf](https://github.com/criess374/discgolf) - Data analysis of disc golf etc
 - [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) - A feature-rich command-line audio/video downloader
 - [vasqued2/ha-teamtracker](https://github.com/vasqued2/ha-teamtracker) - Home Assistant integration that provides real-time scores in multiple professional (NBA, NFL, NHL, MLB, MLS, and more), college (NCAA), and international (soccer, golf, tennis, mma, racing) sports usi
 - [wizarrrr/wizarr](https://github.com/wizarrrr/wizarr) - Wizarr is an advanced user invitation and management system for Jellyfin, Plex, Emby etc.
