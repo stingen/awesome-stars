@@ -85,6 +85,7 @@
 
 ## JavaScript 
 
+- [Yhoanes/antigravity-android](https://github.com/Yhoanes/antigravity-android) - Antigravity for Android (by Yhoanes) — Standalone Google Antigravity IDE & Native ARM64 Reverse-Engineering APK (Bionic/Rust agy-box, Ghidra 12.1.4, Live Voice & Smart Marketplace)
 - [raydelw-a11y/ring-wyze-hub](https://github.com/raydelw-a11y/ring-wyze-hub) - Ring + Wyze 24/7 Smart Hub
 - [wyze-smart-home/wyze-api](https://github.com/wyze-smart-home/wyze-api) - An un-official API wrapper for Wyze products
 - [ajstrick81/morphe-androidtv-patches](https://github.com/ajstrick81/morphe-androidtv-patches) - Patches for Android TV apks
