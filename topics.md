@@ -327,7 +327,7 @@
 - [rononline/soccerlive](https://github.com/rononline/soccerlive) - HomeAssistant Integration for Soccer - Leagues - Champions League and more
 - [Coolver/home-assistant-vibecode-agent](https://github.com/Coolver/home-assistant-vibecode-agent) - Home Assistant MCP server agent. Enable Claude Code, Cursor, VS Code or any MCP-enabled IDE to help you vibe-code and manage Home Assistant: create and debug automations, design dashboards, tweak them
 - [Adya84/ha-world-cup-2026](https://github.com/Adya84/ha-world-cup-2026) - ⚽ Home Assistant World Cup 2026 integration with live fixtures, results, standings, statistics, predictions and a ready-to-import dashboard.
-- [rusty4444/now-showing-ha](https://github.com/rusty4444/now-showing-ha) - Cinema-style Now Showing marquee display - For use with Home Assistant
+- [rusty4444/now-showing-ha](https://github.com/rusty4444/now-showing-ha) - Showtime (formerly Now Showing): cinema marquee kiosk for Home Assistant. Now Showing, Recently Added and Coming Soon in one add-on.
 - [GreenNovaEmma/migraine-risk-card](https://github.com/GreenNovaEmma/migraine-risk-card) - A science-backed environmental migraine risk monitoring card for Home Assistant. Tracks 9 weather and air quality factors known to trigger migraines and displays a composite risk score with a visual g
 - [Liionboy/ha-fotmob-fixtures](https://github.com/Liionboy/ha-fotmob-fixtures) - Home Assistant integration for football fixtures, results and upcoming matches via FotMob
 - [Hankanman/Area-Occupancy-Detection](https://github.com/Hankanman/Area-Occupancy-Detection) - A Home Assistant integration to accurately and intelligently track occupancy of an area
@@ -355,7 +355,7 @@
 
 ## html 
 
-- [rusty4444/now-showing-ha](https://github.com/rusty4444/now-showing-ha) - Cinema-style Now Showing marquee display - For use with Home Assistant
+- [rusty4444/now-showing-ha](https://github.com/rusty4444/now-showing-ha) - Showtime (formerly Now Showing): cinema marquee kiosk for Home Assistant. Now Showing, Recently Added and Coming Soon in one add-on.
 
 ## iot 
 
@@ -367,7 +367,7 @@
 ## javascript 
 
 - [wyze-smart-home/wyze-api](https://github.com/wyze-smart-home/wyze-api) - An un-official API wrapper for Wyze products
-- [rusty4444/now-showing-ha](https://github.com/rusty4444/now-showing-ha) - Cinema-style Now Showing marquee display - For use with Home Assistant
+- [rusty4444/now-showing-ha](https://github.com/rusty4444/now-showing-ha) - Showtime (formerly Now Showing): cinema marquee kiosk for Home Assistant. Now Showing, Recently Added and Coming Soon in one add-on.
 - [noelportugal/wyze-node](https://github.com/noelportugal/wyze-node) - An un-official API wrapper for Wyze products
 
 ## jenkins 
