@@ -40,7 +40,6 @@
 - [english](#english)
 - [esp32](#esp32)
 - [finance](#finance)
-- [flutter](#flutter)
 - [github](#github)
 - [golang](#golang)
 - [google](#google)
@@ -127,7 +126,7 @@
 
 ## android-app 
 
-- [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) - Open source alternative to Nova launcher.
+- [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) - Infinitely customisable Android launcher.
 - [avadhesh18/at4k](https://github.com/avadhesh18/at4k) - AT4K Launcher
 
 ## api 
@@ -282,10 +281,6 @@
 
 - [agigante80/Actual-sync](https://github.com/agigante80/Actual-sync) - Automated bank sync service for Actual Budget - scheduled synchronization, real-time monitoring, and multi-budget management with Telegram notifications
 - [actualbudget/actual](https://github.com/actualbudget/actual) - A local-first personal finance app
-
-## flutter 
-
-- [edde746/plezy](https://github.com/edde746/plezy) - Modern cross-platform media server client built with Flutter
 
 ## github 
 
@@ -460,6 +455,7 @@
 - [activexray/doplarr_rs](https://github.com/activexray/doplarr_rs) - An *arr request bot for Discord, written in Rust
 - [lpleva/home-assistant-eero](https://github.com/lpleva/home-assistant-eero) - Eero integration for Home Assistant
 - [schmittx/home-assistant-eero](https://github.com/schmittx/home-assistant-eero) - Eero integration for Home Assistant
+- [edde746/plezy](https://github.com/edde746/plezy) - Modern cross-platform media server client built with Flutter
 - [anasmadrhar/hass-android](https://github.com/anasmadrhar/hass-android) - Home Assistant Companion for Android
 - [DeepHyperspace/dough-calculator-ha-card](https://github.com/DeepHyperspace/dough-calculator-ha-card) - Home Assistant Lovelace Card for calculating bread dough recipes with pre-ferments, timeline, and proofing time optimization
 - [B03GHB4L1/VizorPlay](https://github.com/B03GHB4L1/VizorPlay) - Football highlight reel generator from match event data
