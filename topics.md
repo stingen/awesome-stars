@@ -115,6 +115,7 @@
 ## android 
 
 - [Yhoanes/antigravity-android](https://github.com/Yhoanes/antigravity-android) - Antigravity for Android (by Yhoanes) — Standalone Google Antigravity IDE & Native ARM64 Reverse-Engineering APK (Bionic/Rust agy-box, Ghidra 12.1.4, Live Voice & Smart Marketplace)
+- [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) - Infinitely customisable Android launcher.
 - [owen282000/life-dashboard-companion-app](https://github.com/owen282000/life-dashboard-companion-app) - Send Health Connect and screen time per app from your Android phone to Home Assistant, MQTT or your own webhook. 41 data types, a backfill of all your history, HMAC-signed, no cloud and no trackers. €
 - [jxlarrea/kiosk-satellite](https://github.com/jxlarrea/kiosk-satellite) - Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up.
 - [germondai/trawl](https://github.com/germondai/trawl) - Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
@@ -126,7 +127,6 @@
 
 ## android-app 
 
-- [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) - Infinitely customisable Android launcher.
 - [avadhesh18/at4k](https://github.com/avadhesh18/at4k) - AT4K Launcher
 
 ## api 
