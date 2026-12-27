@@ -200,7 +200,7 @@
 - [isabellaalstrom/pet_health](https://github.com/isabellaalstrom/pet_health) - A custom integration for logging pet health in Home Assistant. Built very much with the help of Github Copilot.
 - [vinefeeder/TwinVine](https://github.com/vinefeeder/TwinVine) - A single uv install of two packages. Use the VineFeeder GUI for searching and batch downloading; use Envied - with a little bit extra - for command line downloading.
 - [joeblack2k/wyze-native](https://github.com/joeblack2k/wyze-native) - 
-- [lasselian/prism-desktop](https://github.com/lasselian/prism-desktop) - A customizable desktop dashboard for Home Assistant.
+- [lasselian/prism-desktop](https://github.com/lasselian/prism-desktop) - Home Assistant desktop app for Windows, Linux and macOS. Opens your dashboard from the system tray.
 - [Jaredharper1/Sortarr](https://github.com/Jaredharper1/Sortarr) - Media Library Insights
 - [wmoss/ha-wyzeapi](https://github.com/wmoss/ha-wyzeapi) - Home Assistant Integration for Wyze devices.
 - [willcm/ps5-time-management](https://github.com/willcm/ps5-time-management) - 
